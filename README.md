@@ -25,6 +25,7 @@ The interactive version of me lives on [my self-intro site](https://isaacgit1234
 ### `> ls ~/projects`
 
 - **[Isaac-Self-Intro](https://github.com/isaacgit1234/Isaac-Self-Intro)**: interactive self-intro site with an evidence-searchable resume, a walkable life road and a pinboard UI. *(HTML · CSS · JavaScript)*
+- **[Lettuce-Eat-Healthy](https://github.com/isaacgit1234/Lettuce-Eat-Healthy)**: 4-person hackathon app that turns a photo of your fridge into allergy-safe daily meal plans using an LLM, with nutrition tracking and accounts synced through Supabase. I built the pantry, profile and meal-plan core. *(TypeScript · Next.js)*
 - **[Restaurant_Simulator](https://github.com/isaacgit1234/Restaurant_Simulator)**: ~20,000-line restaurant simulator with LLM menu generation over a hand-built libcurl REST client and a resource-constrained kitchen scheduler. *(C++17)*
 - **[Moon_Roguelike_Game](https://github.com/isaacgit1234/Moon_Roguelike_Game)**: turn-based roguelike with a live weather system from a REST API, composable AI behaviours and JUnit tests with stubbed clients. *(Java)*
 - **[Flippy_Digit_Game](https://github.com/isaacgit1234/Flippy_Digit_Game)**: falling-target game built as pure functional-reactive streams with a seeded, fully deterministic PRNG. *(TypeScript · RxJS)*
